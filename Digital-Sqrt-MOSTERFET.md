@@ -18,11 +18,10 @@ Note:  Some users are confused at the size of green trigger connector. It is a v
 
 Even though the output on the Printer Main Board was designed for several amps it will only deliver what is needed.
 
-
-#Power Supply Configurations (duel supply)
+# Power Supply Configurations
 There are two basic power supply configurations for the MOSTERFET. Single-Supply and Duel-Supply.
 
-##Dual Supply Operation
+## Dual Supply Operation
 Below the power is configured with two power supplies.  One of the power supplies is connected to the Printer Main Board and the other is connected to the MOSTERFET.
 
 (ADD picture)
@@ -31,13 +30,13 @@ Notice that the ground of the MOSTERFET and the Printer Main board are completel
 
 The second advantage is that the MOSTERFET can use a voltage that is greater than the Printer Main Board’s speechified value.  
 
-##Single supply Operation
+## Single supply Operation
 Below is how you would configure the printer with one supply.   
 (ADD PICTURE)
 The down side of this configuration is both the MOSTERFET and the Printer Main Board must be rated to use the voltage supplied.    
 
 
-#Over Driving Your Heated Bed
+# Over Driving Your Heated Bed
 Overdriving your heated bed is using a 12v bed and running it at more then 12v. Doing so greatly reduces warm up times and increases top end temperature for the bed. In fact, the top end temp will double if you double the voltage.  
 
 But therein lies one of the big issues.  If your heated bed can reach 130 degrees C at 12v; now it will be doing 260 degrees C.  Lead-free solder melts at 188 degrees C.  This sounds like a fire hazard to us.  We really don’t recommend doing this.
@@ -55,7 +54,7 @@ However, we also recognize the MOSTERFET lends itself to this kind of activity. 
 
 Again, we don’t recommend this.  You are on your own.  If your printer catches fire ……. we told you so. 
 
-#Wire Sizing
+# Wire Sizing
 Wire is probably the most misused part in the DIY 3D printer market.  We should talk about what ratings are used when specifying the wire to use in an application.
 
 Voltage – This is really specifying how good the insulation is.  The higher the voltage, the thicker the insulation is going to be. 
