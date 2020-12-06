@@ -2,7 +2,7 @@
 The MOSTERFET was designed to meet the need for a low cost high power driver for 3d printer Hotend or and heated beds. We wanted a good quality product and recognized the need for more than one channel.  Many printers are coming out with multiple hotend's and heated bed zones.
 
 If you would like to know our design process please see our Inscructable Article written by our Design Enganeer Adrian West.
-Article - [(HERE)](https://www.instructables.com/MOSTER-FET-Dual-500Amp-40-Volt-MOSFET-3d-Printer-H/)
+[(HERE)](https://www.instructables.com/MOSTER-FET-Dual-500Amp-40-Volt-MOSFET-3d-Printer-H/)
 
 
 # Theory of Operation
