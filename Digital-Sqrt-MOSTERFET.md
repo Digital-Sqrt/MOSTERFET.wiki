@@ -77,5 +77,5 @@ The automotive charts suggests a wire between 14-10 AWG.  That depends on the le
 
 **We recommend 12 AWG wire.  It’s a good balance between line loss and size.**
 
-#Case Installation
+# Case Installation
 
