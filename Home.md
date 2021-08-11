@@ -91,6 +91,6 @@ Bothe MOSFET channels are completely isolated.   You don’t need two power supp
 ![How to wire MOSTERFET](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/How_to_wire.png)
 
 # MOSTERFET Electrical Specifications
-![MOSTERFET Electrical Specifications](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/specs.png)
+![MOSTERFET Electrical Specifications](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/specs_02.png)
 
 
