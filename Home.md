@@ -21,7 +21,7 @@ Basically, instead of the heated bed being the load on the controller board, the
 
 ![](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Green_connector.png)
 
-Note:  Some users are confused at the size of green trigger connector. It is a very tiny connector.  Previously, the heated bed output had large wires installed.  Now these very tiny wires are being used.  This is perfectly fine to do.  Because the max draw is 50mA from the controller board.  
+Note:  Some users are confused at the size of green trigger connector. It is a very tiny connector.  Previously, the heated bed output had large wires installed.  Now these very tiny wires are being used.  This is perfectly fine to do.  Because the max draw is 20mA from the controller board.  
 
 Even though the output on the Printer Main Board was designed for several amps it will only deliver what is needed.
 
