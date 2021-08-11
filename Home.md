@@ -9,6 +9,7 @@ If you would like to know our design process please see our Inscructable Article
 
 
 # Theory of Operation
+![](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Common%20usage%20(tided%20to%20FET).PNG)
 The MOSTERFET uses an optically isolated transistor to turn on the MOSFET.  This allows the MOSFET to be turned on in a variety of ways.  It also allows the heated bed to operate at a different voltage than the main control board.
 
 When the trigger on the MOSTERFET is supplied with 5mA, the output MOSFET will turn on.  If you notice U1 (TLP182) it has 2 LED’s going in opposite directions.  This makes the polarity of the heated bed output unimportant.  One of the 2 LED’s is going to turn on the output driver no matter how you wire it.
@@ -16,6 +17,9 @@ When the trigger on the MOSTERFET is supplied with 5mA, the output MOSFET will t
 When the LED turns on, the light from the LED causes Q1 to conduct. 
 
 Basically, instead of the heated bed being the load on the controller board, the MOSTERFET’s trigger circuit is.  Most users will be using this configuration.
+
+
+![](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Green_connector.png)
 
 Note:  Some users are confused at the size of green trigger connector. It is a very tiny connector.  Previously, the heated bed output had large wires installed.  Now these very tiny wires are being used.  This is perfectly fine to do.  Because the max draw is 50mA from the controller board.  
 
@@ -27,15 +31,16 @@ There are two basic power supply configurations for the MOSTERFET. Single-Supply
 ## Dual Supply Operation
 Below the power is configured with two power supplies.  One of the power supplies is connected to the Printer Main Board and the other is connected to the MOSTERFET.
 
-(ADD picture)
+![Dual Supply](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Dual%20Supply.png)
 
 Notice that the ground of the MOSTERFET and the Printer Main board are completely different.  That is the advantage of optical isolation.  Large power surges (like switching a heated bed) don’t affect the Printer Main Board.  
 
-The second advantage is that the MOSTERFET can use a voltage that is greater than the Printer Main Board’s speechified value.  
+The second advantage is that the MOSTERFET can use a voltage that is greater than the Printer Main Board’s specified value.  
 
 ## Single supply Operation
 Below is how you would configure the printer with one supply.   
-(ADD PICTURE)
+![Sigle Supply](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Single%20Supply.png)
+
 The down side of this configuration is both the MOSTERFET and the Printer Main Board must be rated to use the voltage supplied.    
 
 
