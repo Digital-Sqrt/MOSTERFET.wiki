@@ -70,14 +70,6 @@ Voltage – This is really specifying how good the insulation is.  The higher th
 Current – This is the one you need to watch.  Any given length of wire at a specific gauge is going to have a fixed resistance.  As the current increases, more ,and more voltage is dropped across the wire.  This also causes a heating effect in the wire.  I^2 x R = the energy that is being used to heat the wire.  This is the same principle that your heated bed works on.    
 
 Consider this.  If you have a heated bed that is rated for 12v and it draws 12A, its resistance is 1 ohm.  Now let’s say the wire that was used to power the bed is .25 Ohms.  That is not much.  But if you compare it to the heated bed, it is 25%.  That is HUGE.  25% of the power intended to heat the bed is lost.  These numbers are a bit of an exaggeration but the idea still holds true.  Using the right size wire is very important.
-
-Gauge –   Digital Sqrt uses the American Wire Gauge.   There are lots of standards for wire diameter.  For example: 
-
-
-
-This is really between AWG18-16.  (Larger numbers mean smaller wire size.)  A 4-foot piece of the wire in the picture is only rated for 15Amps.
-
-The MOSTERFET is capable of controlling much more than 15 Amps. Make sure you get the right size wire.  If the wire you are buying is too small, your heated bed may not perform optimally.  
  
 What size wire should you be using?  That is easy.  Consult an automotive wire gauge chart.  
 
@@ -85,4 +77,20 @@ The automotive charts suggests a wire between 14-10 AWG.  That depends on the le
 
 **We recommend 12 AWG wire.  It’s a good balance between line loss and size.**
 
-# Case Installation
+# Installation
+## Mounting
+The Mosterfet has a similar mounting patter and size to many of the common MOSFT board in the market.
+Below are the dimensions of the MOSTERFET board.   It will fit in a good many different brackets found on Thingiverse.  Such as https://www.thingiverse.com/thing:2018906
+
+## Installation Wiring
+If you have a connector kit you will need to solder some wire onto the TX60 connectors.  We recommend AWG 12 - AWG 12 wire for this job.  You can use this video (HERE) if you have never soldered these connectors before.
+
+This diagram is the most common printer connection.  XT-60 Connectors polarity are marked on the board and on the connectors.    The polarity on the green screw terminals does not matter.
+
+Bothe MOSFET channels are completely isolated.   You don’t need two power supplies.  However you must power both channels. 
+![How to wire MOSTERFET](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/How_to_wire.png)
+
+# MOSTERFET Electrical Specifications
+![MOSTERFET Electrical Specifications](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/specs.png)
+
+
