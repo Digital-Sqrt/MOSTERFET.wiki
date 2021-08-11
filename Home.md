@@ -7,6 +7,8 @@ The MOSTERFET was designed to meet the need for a low cost high power driver for
 If you would like to know our design process please see our Inscructable Article written by our Design Enganeer Adrian West.
 [(HERE)](https://www.instructables.com/MOSTER-FET-Dual-500Amp-40-Volt-MOSFET-3d-Printer-H/)
 
+We recognize that 60Amps is is more than over kill for most heated beds.  More like nuking a dead horse.  But there in lies some of the problem with specifying current draw for a device like this.  The real test is total resistance of the contacts when the MOSFET is on!  The MOSTERFET has less then 2mOhms of on resistance at 20 Amps.  
+
 
 # Theory of Operation
 ![](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Common%20usage%20(tided%20to%20FET).PNG)
@@ -19,7 +21,7 @@ When the LED turns on, the light from the LED causes Q1 to conduct.
 Basically, instead of the heated bed being the load on the controller board, the MOSTERFET’s trigger circuit is.  Most users will be using this configuration.
 
 
-![](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Green_connector.png)
+![Ttigger connector](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Green_connector.png)
 
 Note:  Some users are confused at the size of green trigger connector. It is a very tiny connector.  Previously, the heated bed output had large wires installed.  Now these very tiny wires are being used.  This is perfectly fine to do.  Because the max draw is 20mA from the controller board.  
 
