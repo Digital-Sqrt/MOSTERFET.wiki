@@ -65,13 +65,13 @@ However, we also recognize the MOSTERFET lends itself to this kind of activity. 
 Again, we don’t recommend this.  You are on your own.  If your printer catches fire ……. we told you so. 
 
 # Wire Sizing
-Wire is probably the most misused part in the DIY 3D printer market.  We should talk about what ratings are used when specifying the wire to use in an application.
+Wire is probably the most miss-understood topic in the DIY 3D printer market.  We should talk about how wire is rated and how to use the  ratings.
 
 Voltage – This is really specifying how good the insulation is.  The higher the voltage, the thicker the insulation is going to be. 
 
 Current – This is the one you need to watch.  Any given length of wire at a specific gauge is going to have a fixed resistance.  As the current increases, more ,and more voltage is dropped across the wire.  This also causes a heating effect in the wire.  I^2 x R = the energy that is being used to heat the wire.  This is the same principle that your heated bed works on.    
 
-Consider this.  If you have a heated bed that is rated for 12v and it draws 12A, its resistance is 1 ohm.  Now let’s say the wire that was used to power the bed is .25 Ohms.  That is not much.  But if you compare it to the heated bed, it is 25%.  That is HUGE.  25% of the power intended to heat the bed is lost.  These numbers are a bit of an exaggeration but the idea still holds true.  Using the right size wire is very important.
+Consider this.  If you have a heated bed that is rated for 12v and it draws 12A, its resistance is 1 ohm.  Now let’s say the wire that was used to power the bed is .1 Ohms.  Not much but lets do the math.  Instead of 1 ohm you have 1.1. Instead of drawing  12A the system will draw 10.9Amps.  12v / 1.1 = 10.9A not the expected 12A.  Power = I^2*R so 10.9^2 * 1ohm = 118.8Watts at your heated bed. You should have 144Watts. That is HUGE. 17.5% of the power intended to heat the bed is lost. Using the right size wire is very important.
  
 What size wire should you be using?  That is easy.  Consult an automotive wire gauge chart.  
 
